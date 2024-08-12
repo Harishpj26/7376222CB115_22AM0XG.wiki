@@ -77,9 +77,13 @@ vs code and python installed:
 
 ![image](https://github.com/user-attachments/assets/47bb6489-3275-4a6e-aaf4-a9bcde222a33)
 
+flask program source code and terminal output :
 
+![image](https://github.com/user-attachments/assets/ea1a48fd-637f-4229-b3e0-7270e8cac6da)
 
+flask program application output:
 
+![image](https://github.com/user-attachments/assets/fb26b2b7-6470-430e-9485-aa3b48936f62)
 
 
 
