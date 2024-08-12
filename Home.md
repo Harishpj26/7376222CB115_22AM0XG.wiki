@@ -75,6 +75,10 @@ vs code and python installed:
 
 17.docker run -itd -p 80:80 nginx
 
+![image](https://github.com/user-attachments/assets/47bb6489-3275-4a6e-aaf4-a9bcde222a33)
+
+
+
 
 
 
