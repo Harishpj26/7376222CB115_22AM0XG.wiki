@@ -85,6 +85,10 @@ vs code and python installed:
 
 ![image](https://github.com/user-attachments/assets/fb26b2b7-6470-430e-9485-aa3b48936f62)
 
+build :
+
+docker build -t dockerusername/filename .
+
 
 
 
