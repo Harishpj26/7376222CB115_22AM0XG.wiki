@@ -57,7 +57,23 @@ vs code and python installed:
 
 ![image](https://github.com/user-attachments/assets/10d6b563-0e99-43c8-9dc4-4bb049129c99)
 
-13.
+13.docker rm
+ 
+![image](https://github.com/user-attachments/assets/8095e713-d567-423b-af10-20fbb2664ab9)
+
+14.docker rmi (image)
+
+![image](https://github.com/user-attachments/assets/a7bdde3b-8997-4d67-8686-d1d3cbe503f9)
+
+15.docker stop (containerid)
+
+![image](https://github.com/user-attachments/assets/84cf6ae8-90d4-447f-82cf-255b8ec3efbf)
+
+16.docker restart (containerid)
+
+![image](https://github.com/user-attachments/assets/9aeb31e8-7413-4b4a-a2a8-180a882e30ed)
+
+17.docker run -itd -p 80:80 nginx
 
 
 
