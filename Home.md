@@ -9,9 +9,12 @@ Dockerhub:
 vs code and python installed:
 ![image](https://github.com/user-attachments/assets/e4e4fd7a-9f32-4947-80d8-165d5bda3c61)
 # Docker CLI commands:
-1. docker version 
+1. docker version
+ 
 ![image](https://github.com/user-attachments/assets/4974b407-0bf6-41a1-9990-0434ec7a08ab)
+
 2. docker info 
+
 ![image](https://github.com/user-attachments/assets/8ed98406-5d75-4a74-ba00-acf0876f1197)
 3. docker system info 
 ![image](https://github.com/user-attachments/assets/1829818b-fd85-43db-ae10-838a2c8db1dc)
