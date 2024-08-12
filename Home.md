@@ -24,10 +24,20 @@ vs code and python installed:
 ![image](https://github.com/user-attachments/assets/134415fb-a461-45f1-8736-e3beb1d5f497)
 
 6. docker logout 
+![image](https://github.com/user-attachments/assets/436bef2d-c31d-4764-9bef-de61e20cf9fe)
+
 7. docker search nginx 
+![image](https://github.com/user-attachments/assets/f987a0d2-128f-4796-a6de-7462a4ec42d9)
+
 8. docker pull nginx
-9. docker images 
+![image](https://github.com/user-attachments/assets/f6bdb1bb-40db-4e59-8ef1-3b05c4dc16a2)
+
+9. docker images
+![image](https://github.com/user-attachments/assets/0605c56d-ad38-4ab8-a39f-77165264310c)
+ 
 10. docker ps
+![image](https://github.com/user-attachments/assets/caacbcc9-b586-4f3e-a138-816e74ad9995)
+
 11. docker ps -a
 
 
