@@ -34,11 +34,14 @@ vs code and python installed:
 
 9. docker images
 ![image](https://github.com/user-attachments/assets/0605c56d-ad38-4ab8-a39f-77165264310c)
- 
-10. docker ps
-![image](https://github.com/user-attachments/assets/caacbcc9-b586-4f3e-a138-816e74ad9995)
 
-11. docker ps -a
+10. docker run -itd nginx
+![image](https://github.com/user-attachments/assets/6f41e55c-2016-4757-8474-d235aa123d11)
+11. docker ps
+![image](https://github.com/user-attachments/assets/caacbcc9-b586-4f3e-a138-816e74ad9995)
+12. docker ps -a
+![image](https://github.com/user-attachments/assets/10d6b563-0e99-43c8-9dc4-4bb049129c99)
+
 
 
 
