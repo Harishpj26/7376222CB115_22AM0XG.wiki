@@ -105,6 +105,14 @@ docker push :
 ![image](https://github.com/user-attachments/assets/c8068bb2-ebe3-4a3a-9a0b-2507cedfb86e)
 
 
+![image](https://github.com/user-attachments/assets/58ebe361-574d-4f31-b6af-fe1c4f55b25b)
+
+
+
+![image](https://github.com/user-attachments/assets/b66fdf72-e64f-4431-baa6-af4eac99589f)
+
+
+
 
 
 
