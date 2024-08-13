@@ -94,6 +94,11 @@ vs code and python installed:
 
 ![image](https://github.com/user-attachments/assets/b97c53d2-1922-410b-81e0-5df26008b296)
 
+output:
+
+![image](https://github.com/user-attachments/assets/e72b700c-cc30-419b-aa02-b84efbbe010d)
+
+
 
 
 
