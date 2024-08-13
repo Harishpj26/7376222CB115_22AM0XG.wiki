@@ -98,6 +98,11 @@ output:
 
 ![image](https://github.com/user-attachments/assets/e72b700c-cc30-419b-aa02-b84efbbe010d)
 
+docker push :
+
+![image](https://github.com/user-attachments/assets/41e5284d-7ffa-40eb-9485-e03b92cac2a4)
+
+
 
 
 
