@@ -21,5 +21,10 @@ III. `docker exec -it <container_id> /bin/bash:`
 VI.`docker system prune:`
 
 
+VII.docker compose version
+
+![image](https://github.com/user-attachments/assets/aea3259d-e0b5-4d61-8361-e3bbbffb12fb)
+
+
 
 
