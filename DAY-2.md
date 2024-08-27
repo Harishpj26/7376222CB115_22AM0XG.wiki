@@ -13,12 +13,18 @@ II. `docker save -o <tar name> <image> and docker load --input <tar name>:`
 ![image](https://github.com/user-attachments/assets/207fac87-13a4-4c31-8390-8721f4b71ec5)
 
 III. `docker exec -it <container_id> /bin/bash:`
+![image](https://github.com/user-attachments/assets/c67007da-8169-4f3f-b8ff-816d2b57b0dd)
+
 
 `IV. docker rename <old container name> <new container name>:`
 
 `V.docker history <image>:`
+![image](https://github.com/user-attachments/assets/04fc0a54-2198-4010-b07d-93407654a625)
+
 
 VI.`docker system prune:`
+![image](https://github.com/user-attachments/assets/52bc9a9f-d7a8-4b4a-bc71-21bb6890975e)
+
 
 
 VII.docker compose version
