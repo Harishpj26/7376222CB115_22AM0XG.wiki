@@ -32,14 +32,34 @@ VI.`docker system prune:`
 
 
 
-VII. docker compose version
+VII. `docker compose version`
 
 ![image](https://github.com/user-attachments/assets/aea3259d-e0b5-4d61-8361-e3bbbffb12fb)
 
 
-VIII. docker compose up
+`VIII. docker compose up`
 
 ![image](https://github.com/user-attachments/assets/c50e0a9b-c186-4fea-971f-e8dd9484df2a)
+
+![image](https://github.com/user-attachments/assets/3aa21f84-d426-484f-92c8-19d75efe20db)
+
+
+# `Docker with ML;`
+
+1.app.py
+
+![image](https://github.com/user-attachments/assets/4521a191-8a91-497c-9f53-40c77e32f9c2)
+
+
+ii.docker file 
+
+![image](https://github.com/user-attachments/assets/6588d846-37a4-4997-8c72-bbcc839efdda)
+
+
+iii.output
+
+![image](https://github.com/user-attachments/assets/930667b7-20e1-4d70-856e-2558f7abca5c)
+
 
 
 
