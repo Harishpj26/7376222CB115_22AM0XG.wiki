@@ -18,11 +18,16 @@ III. `docker exec -it <container_id> /bin/bash:`
 
 `IV. docker rename <old container name> <new container name>:`
 
+![image](https://github.com/user-attachments/assets/44383704-2c25-4b6d-aaf8-9079aa31884c)
+
+
 `V.docker history <image>:`
+
 ![image](https://github.com/user-attachments/assets/04fc0a54-2198-4010-b07d-93407654a625)
 
 
 VI.`docker system prune:`
+
 ![image](https://github.com/user-attachments/assets/52bc9a9f-d7a8-4b4a-bc71-21bb6890975e)
 
 
