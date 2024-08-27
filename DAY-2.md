@@ -32,9 +32,17 @@ VI.`docker system prune:`
 
 
 
-VII.docker compose version
+VII. docker compose version
 
 ![image](https://github.com/user-attachments/assets/aea3259d-e0b5-4d61-8361-e3bbbffb12fb)
+
+
+VIII. docker compose up
+
+![image](https://github.com/user-attachments/assets/c50e0a9b-c186-4fea-971f-e8dd9484df2a)
+
+
+
 
 
 
